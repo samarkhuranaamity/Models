@@ -1,0 +1,80 @@
+# WhatsApp Intent Detection Engine (v1)
+
+A lightweight, production-ready intent classification engine for WhatsApp-style messages.
+
+---
+
+## 🎯 Purpose
+
+Classify incoming messages into:
+- **cold** → greetings, identity checks, junk
+- **unclear** → vague human replies
+- **qualified** → pricing, demo, buying intent
+
+Only **qualified** messages should notify the business owner.
+
+---
+
+## 🧠 Decision Flow
+
+Rules → ML Model → Safety Logic
+
+- Rules block noise (hi, who is this, etc.)
+- ML detects business intent
+- Safety logic prevents false positives
+
+---
+
+## 📂 Folder Structure
+
+# WhatsApp Intent Detection Engine (v1)
+
+A lightweight, production-ready intent classification engine for WhatsApp-style messages.
+
+---
+
+## 🎯 Purpose
+
+Classify incoming messages into:
+- **cold** → greetings, identity checks, junk
+- **unclear** → vague human replies
+- **qualified** → pricing, demo, buying intent
+
+Only **qualified** messages should notify the business owner.
+
+---
+
+## 🧠 Decision Flow
+
+Rules → ML Model → Safety Logic
+
+- Rules block noise (hi, who is this, etc.)
+- ML detects business intent
+- Safety logic prevents false positives
+
+---
+
+## 📂 Folder Structure
+
+Prod/
+├── model/
+│ └── whatsapp_intent_v1_prod.joblib
+├── schema.py
+├── rules.py
+├── inference.py
+├── predict_intent.py
+├── run.py
+├── VERSION
+└── README.md
+---
+
+## ▶️ How to Run (CLI Mode)
+
+```bash
+python run.py
+
+Then type messages:
+
+intent> hi
+intent> pricing please
+intent> need demo

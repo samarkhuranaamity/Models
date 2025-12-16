@@ -1,0 +1,25 @@
+@echo off
+title WhatsApp Intent Engine v1
+
+echo ================================
+echo   WhatsApp Intent Engine v1
+echo ================================
+echo.
+echo Type your message and press ENTER
+echo Type 'exit' to quit
+echo.
+
+:loop
+set /p user_input=intent^> 
+
+if /I "%user_input%"=="exit" goto end
+if /I "%user_input%"=="quit" goto end
+
+python run.py "%user_input%"
+echo.
+goto loop
+
+:end
+echo.
+echo Exiting Intent Engine...
+pause
