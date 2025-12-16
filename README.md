@@ -89,8 +89,6 @@ installs required packages
 runs the intent engine
 
 Manual run
-bash
-Copy code
 python run.py
 📂 Project Structure (Production)
 
