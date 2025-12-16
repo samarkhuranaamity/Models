@@ -40,8 +40,7 @@ Lead State Logic (time + replies)
 ↓
 Owner Notification (only hot leads)
 
-yaml
-Copy code
+
 
 Key design principle:  
 **Decision-making and conversation are strictly separated.**
