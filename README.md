@@ -93,8 +93,7 @@ bash
 Copy code
 python run.py
 📂 Project Structure (Production)
-pgsql
-Copy code
+
 Prod/
 ├── model/
 │   └── whatsapp_intent_v1_prod.joblib
